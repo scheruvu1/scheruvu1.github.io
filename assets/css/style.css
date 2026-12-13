@@ -6,7 +6,7 @@
 
 :root{--ink:#1f2433;--muted:#5d6475;--accent:#18453b;--accent-soft:rgba(24,69,59,.09);--line:#dfe5e2;--bg:#fff;--tint:#f5f8f7}
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:24px}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Crimson Pro","Liberation Serif",Georgia,serif;font-size:20px;line-height:1.6;-webkit-font-smoothing:antialiased}
 body *{font-family:inherit}
