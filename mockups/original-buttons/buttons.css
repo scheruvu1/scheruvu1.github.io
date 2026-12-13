@@ -1,0 +1,63 @@
+
+/* Compact copper buttons for publication and working-paper actions.
+   Loaded only by /mockups/original-buttons/. */
+.entry-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 0.15em 0 0.9em;
+}
+.entry-btn,
+.paper details.abstract summary.entry-btn {
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #ce8464;
+  background: #fff;
+  border: 1px solid rgba(206, 132, 100, 0.7);
+  border-radius: 999px;
+  padding: 4px 11px;
+  line-height: 1.35;
+  cursor: pointer;
+}
+.prose a.entry-btn {
+  color: #ce8464;
+  text-decoration: none;
+}
+.entry-btn:hover,
+.paper details.abstract summary.entry-btn:hover,
+.paper details.abstract[open] > summary.entry-btn {
+  background: #ce8464;
+  color: #fff;
+  text-decoration: none;
+}
+.entry-actions details.abstract {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  border-bottom: 0;
+}
+.entry-actions details.abstract[open] {
+  flex-basis: 100%;
+}
+.entry-actions details.abstract summary::before {
+  content: none;
+  margin: 0;
+  width: 0;
+}
+.entry-actions details.abstract summary {
+  padding: 4px 11px;
+}
+.entry-actions details.abstract .abstract-body {
+  flex: 1 0 100%;
+  padding: 0.35em 0 0.15em;
+}
+@media (max-width: 800px) {
+  .entry-actions { gap: 6px; }
+}
