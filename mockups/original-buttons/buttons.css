@@ -36,7 +36,7 @@
 }
 
 /* Crimson Pro everywhere. Sizes keep the root site's hierarchy, scaled
-   about 20/18 because Crimson Pro's x-height is smaller than Outfit. */
+   about 20/18 because this face has a smaller x-height. */
 body,
 body * {
   font-family: "Crimson Pro", "Liberation Serif", Georgia, serif;
