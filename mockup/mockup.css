@@ -20,6 +20,7 @@ a:hover{text-decoration-color:var(--accent)}
 .nav-toggle{position:absolute;opacity:0;pointer-events:none}
 .site-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
 .bar{max-width:1180px;margin:0 auto;padding:18px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand-deg{text-transform:none;letter-spacing:.02em;font-weight:500}
 .brand{color:var(--ink);text-decoration:none;text-transform:uppercase;letter-spacing:.22em;font-size:20px;font-weight:600}
 .desktop-nav ul,.mobile-nav ul{list-style:none;margin:0;padding:0}
 .desktop-nav ul{display:flex;gap:6px}
