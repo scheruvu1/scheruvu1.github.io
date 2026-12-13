@@ -14,14 +14,14 @@
 <meta property="og:url" content="https://sivaramcheruvu.com/mockup/teaching/">
 <meta property="og:image" content="https://sivaramcheruvu.com/mockup/portrait.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/mockup/mockup.css?v=green2">
+<link rel="stylesheet" href="/mockup/mockup.css?v=a11y2">
+<noscript><style>@media (max-width:980px){.desktop-nav{display:block!important}.menu-button{display:none}.bar{flex-wrap:wrap}.brand{position:static;transform:none}}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
-<input class="nav-toggle" type="checkbox" id="nav-toggle">
 <header class="site-header">
   <div class="bar">
-    <label class="menu-button" for="nav-toggle"><span class="sr-only">Open menu</span><span class="burger" aria-hidden="true"></span></label>
+    <button type="button" class="menu-button" id="menu-open" aria-expanded="false" aria-controls="mobile-panel"><span class="sr-only">Menu</span><span class="burger" aria-hidden="true"></span></button>
     <a class="brand" href="/mockup/">Sivaram Cheruvu<span class="brand-deg">, Ph.D.</span></a>
     <nav class="desktop-nav" aria-label="Primary"><ul>
 <li><a href="/mockup/">Home</a></li>
@@ -32,9 +32,9 @@
     </ul></nav>
   </div>
 </header>
-<div class="mobile-panel">
+<div class="mobile-panel" id="mobile-panel" role="dialog" aria-modal="true" aria-label="Site menu">
   <nav class="mobile-nav" aria-label="Mobile">
-    <label class="close-button" for="nav-toggle"><span class="sr-only">Close menu</span><span aria-hidden="true">&times;</span></label>
+    <button type="button" class="close-button" id="menu-close"><span class="sr-only">Close menu</span><span aria-hidden="true">&times;</span></button>
     <ul>
 <li><a href="/mockup/">Home</a></li>
 <li><a href="/s/Cheruvu_CV.pdf">CV</a></li>
@@ -44,8 +44,8 @@
     </ul>
   </nav>
 </div>
-<div class="banner">Design mockup. The live site is unchanged. <a href="/">Back to the current site</a></div>
-<main id="content">
+<div class="banner" role="region" aria-label="Mockup notice">Design mockup. The live site is unchanged. <a href="/">Back to the current site</a></div>
+<main id="content" tabindex="-1">
 <div class="wrap">
   <header class="page-head">
     <h1>Teaching</h1>
@@ -54,61 +54,61 @@
   <h3 class="level">Undergraduate</h3>
   <article class="paper course">
     <p class="cite"><span class="code">PLS 322</span> <span class="ptitle">Comparative Legal Systems</span><span class="when">Fall 2025, Fall 2026, Spring 2027</span></p>
-    <div class="entry-actions"><button type="button" class="entry-btn" data-abs aria-expanded="true" aria-controls="desc-m1">Description</button><a class="entry-btn" href="/s/Comparative_Courts_Syllabus-tthz.pdf" target="_blank" rel="noopener">Syllabus</a></div>
+    <div class="entry-actions"><button type="button" class="entry-btn" data-abs aria-expanded="true" aria-controls="desc-m1">Description<span class="sr-only"> for Comparative Legal Systems</span></button><a class="entry-btn" href="/s/Comparative_Courts_Syllabus-tthz.pdf" target="_blank" rel="noopener">Syllabus<span class="sr-only"> for Comparative Legal Systems</span><span class="sr-only"> (opens in a new tab)</span></a></div>
     <div class="abstract-body" id="desc-m1"><p>This course offers an introduction to the study of judiciaries across the world. It aims to provide a foundation for students to understand the interaction between law, courts, and politics in various contexts. Students will learn about the rule of law, judicial behavior, the role of the judiciary in the separation of powers, among other topics.</p></div>
   </article>
   <article class="paper course">
     <p class="cite"><span class="code">PLS 392</span> <span class="ptitle">International Law</span><span class="when">Fall 2025, Fall 2026</span></p>
-    <div class="entry-actions"><button type="button" class="entry-btn" data-abs aria-expanded="false" aria-controls="desc-m2">Description</button><a class="entry-btn" href="/s/International_Law_Syllabus_MSU.pdf" target="_blank" rel="noopener">Syllabus</a></div>
+    <div class="entry-actions"><button type="button" class="entry-btn" data-abs aria-expanded="false" aria-controls="desc-m2">Description<span class="sr-only"> for International Law</span></button><a class="entry-btn" href="/s/International_Law_Syllabus_MSU.pdf" target="_blank" rel="noopener">Syllabus<span class="sr-only"> for International Law</span><span class="sr-only"> (opens in a new tab)</span></a></div>
     <div class="abstract-body" id="desc-m2" hidden><p>This course analyzes the concepts and bases of public international law. The first part of the course explores competing perspectives on international law and politics, namely how the law is made, broken, and upheld. The second part of the course focuses on property rights and economic exchange. This signifies the specific standards and rules that govern international commerce. The third part of the course covers peace, war, and new challenges and developments in international law. Topics in this section of the course include the use of force, human rights, and environmental protection.</p></div>
   </article>
   <h2 class="inst">University of Texas at Dallas</h2>
   <h3 class="level">Graduate</h3>
   <article class="paper course">
     <p class="cite"><span class="code">PSCI 6337</span> <span class="ptitle">Comparative Institutions</span><span class="when">Spring 2023, Spring 2025</span></p>
-    <div class="entry-actions"><button type="button" class="entry-btn" data-abs aria-expanded="false" aria-controls="desc-m3">Description</button><a class="entry-btn" href="/s/Comparative_Institutions_Grad_Syllabus.pdf" target="_blank" rel="noopener">Syllabus</a></div>
+    <div class="entry-actions"><button type="button" class="entry-btn" data-abs aria-expanded="false" aria-controls="desc-m3">Description<span class="sr-only"> for Comparative Institutions</span></button><a class="entry-btn" href="/s/Comparative_Institutions_Grad_Syllabus.pdf" target="_blank" rel="noopener">Syllabus<span class="sr-only"> for Comparative Institutions</span><span class="sr-only"> (opens in a new tab)</span></a></div>
     <div class="abstract-body" id="desc-m3" hidden><p>Political institutions is the study of how the contextual features of a collective choice setting affect individual behavior within that setting. Within this course we will study a variety of collective choice settings including elections, legislatures, and judiciaries to examine how rules and procedures affect actors’ behavior and incentives.</p></div>
   </article>
   <article class="paper course">
     <p class="cite"><span class="code">PSCI 6321</span> <span class="ptitle">Proseminar in Comparative Politics</span><span class="when">Fall 2022, Fall 2024</span></p>
-    <div class="entry-actions"><button type="button" class="entry-btn" data-abs aria-expanded="false" aria-controls="desc-m4">Description</button><a class="entry-btn" href="/s/Comparative_Politics_Grad_Syllabus.pdf" target="_blank" rel="noopener">Syllabus</a></div>
+    <div class="entry-actions"><button type="button" class="entry-btn" data-abs aria-expanded="false" aria-controls="desc-m4">Description<span class="sr-only"> for Proseminar in Comparative Politics</span></button><a class="entry-btn" href="/s/Comparative_Politics_Grad_Syllabus.pdf" target="_blank" rel="noopener">Syllabus<span class="sr-only"> for Proseminar in Comparative Politics</span><span class="sr-only"> (opens in a new tab)</span></a></div>
     <div class="abstract-body" id="desc-m4" hidden><p>This course examines various approaches to the study of comparative politics, including structural, cultural, economic, and institutional theories of government. Students will gain an understanding of major theoretical works in comparative politics as well as empirical applications. Substantive topics include state development, democracy and democratization, party systems, authoritarian governments, economic growth, and civil conflict.</p></div>
   </article>
   <article class="paper course">
     <p class="cite"><span class="code">PSCI 6342</span> <span class="ptitle">Comparative Courts and Law</span><span class="when">Spring 2022, Spring 2024</span></p>
-    <div class="entry-actions"><button type="button" class="entry-btn" data-abs aria-expanded="false" aria-controls="desc-m5">Description</button><a class="entry-btn" href="/s/Comparative_Courts_Syllabus.pdf" target="_blank" rel="noopener">Syllabus</a></div>
+    <div class="entry-actions"><button type="button" class="entry-btn" data-abs aria-expanded="false" aria-controls="desc-m5">Description<span class="sr-only"> for Comparative Courts and Law</span></button><a class="entry-btn" href="/s/Comparative_Courts_Syllabus.pdf" target="_blank" rel="noopener">Syllabus<span class="sr-only"> for Comparative Courts and Law</span><span class="sr-only"> (opens in a new tab)</span></a></div>
     <div class="abstract-body" id="desc-m5" hidden><p>This course offers a graduate-level introduction to the study of courts and law across countries and international organizations. It aims to provide an overarching survey of the scholarship in courts and law to enable students to complete a research design project in the subject matter.</p></div>
   </article>
   <h3 class="level">Undergraduate</h3>
   <article class="paper course">
     <p class="cite"><span class="code">PSCI 3350</span> <span class="ptitle">Comparative Politics</span><span class="when">Spring 2024, Spring 2025</span></p>
-    <div class="entry-actions"><button type="button" class="entry-btn" data-abs aria-expanded="false" aria-controls="desc-m6">Description</button><a class="entry-btn" href="/s/Comparative_Politics_Syllabus.pdf" target="_blank" rel="noopener">Syllabus</a></div>
+    <div class="entry-actions"><button type="button" class="entry-btn" data-abs aria-expanded="false" aria-controls="desc-m6">Description<span class="sr-only"> for Comparative Politics</span></button><a class="entry-btn" href="/s/Comparative_Politics_Syllabus.pdf" target="_blank" rel="noopener">Syllabus<span class="sr-only"> for Comparative Politics</span><span class="sr-only"> (opens in a new tab)</span></a></div>
     <div class="abstract-body" id="desc-m6" hidden><p>This course will provide students an introduction to the study of comparative politics. It will start by introducing students to the concepts of regimes and the state. It will then proceed to other topics such as elections, constitutions, revolutions, protests, communication, and gender that inform political life.</p></div>
   </article>
   <article class="paper course">
     <p class="cite"><span class="code">PSCI 3351</span> <span class="ptitle">Comparative Courts and Law</span><span class="when">Fall 2021, Fall 2023</span></p>
-    <div class="entry-actions"><button type="button" class="entry-btn" data-abs aria-expanded="false" aria-controls="desc-m7">Description</button><a class="entry-btn" href="/s/Comparartive-Courts-Undergrad.pdf" target="_blank" rel="noopener">Syllabus</a></div>
+    <div class="entry-actions"><button type="button" class="entry-btn" data-abs aria-expanded="false" aria-controls="desc-m7">Description<span class="sr-only"> for Comparative Courts and Law</span></button><a class="entry-btn" href="/s/Comparartive-Courts-Undergrad.pdf" target="_blank" rel="noopener">Syllabus<span class="sr-only"> for Comparative Courts and Law</span><span class="sr-only"> (opens in a new tab)</span></a></div>
     <div class="abstract-body" id="desc-m7" hidden><p>This course offers an introduction to the study of judiciaries across the world. It aims to provide a foundation for students to understand the interaction between law, courts, and politics in various contexts. Students will learn about the rule of law, judicial behavior, the role of the judiciary in the separation of powers, among other topics.</p></div>
   </article>
   <article class="paper course">
     <p class="cite"><span class="code">PSCI 4309</span> <span class="ptitle">Politics of the European Union</span><span class="when">Fall 2023</span></p>
-    <div class="entry-actions"><button type="button" class="entry-btn" data-abs aria-expanded="false" aria-controls="desc-m8">Description</button><a class="entry-btn" href="/s/Politics_of_the_European_Union_Syllabus.pdf" target="_blank" rel="noopener">Syllabus</a></div>
+    <div class="entry-actions"><button type="button" class="entry-btn" data-abs aria-expanded="false" aria-controls="desc-m8">Description<span class="sr-only"> for Politics of the European Union</span></button><a class="entry-btn" href="/s/Politics_of_the_European_Union_Syllabus.pdf" target="_blank" rel="noopener">Syllabus<span class="sr-only"> for Politics of the European Union</span><span class="sr-only"> (opens in a new tab)</span></a></div>
     <div class="abstract-body" id="desc-m8" hidden><p>This course will examine the history, institutions, and contemporary politics of the European Union (EU). It will start by providing students the normative and strategic foundations for the creation of the EU’s predecessor organizations. It will then explore the EU’s institutions such as the Commission, Parliament, and Court of Justice and their interactions with one another. Students will also explore the politics of the Euro and the consequences of a unified monetary policy. Furthermore, students will learn about the intertwined relationship between national governments and the EU. The course will additionally provide context for emerging euroskepticism and the political dynamics behind Brexit and other anti-EU movements. Lastly, the course will finish by tackling contemporary issues of democratic backsliding in Europe and challenge students to think about whether the EU is a suitable organization to protect liberal democracy.</p></div>
   </article>
   <article class="paper course">
     <p class="cite"><span class="code">PSCI 4363</span> <span class="ptitle">International Law</span><span class="when">Fall 2022, Fall 2024</span></p>
-    <div class="entry-actions"><button type="button" class="entry-btn" data-abs aria-expanded="false" aria-controls="desc-m9">Description</button><a class="entry-btn" href="/s/International_Law_Syllabus.pdf" target="_blank" rel="noopener">Syllabus</a></div>
+    <div class="entry-actions"><button type="button" class="entry-btn" data-abs aria-expanded="false" aria-controls="desc-m9">Description<span class="sr-only"> for International Law</span></button><a class="entry-btn" href="/s/International_Law_Syllabus.pdf" target="_blank" rel="noopener">Syllabus<span class="sr-only"> for International Law</span><span class="sr-only"> (opens in a new tab)</span></a></div>
     <div class="abstract-body" id="desc-m9" hidden><p>This course analyzes the concepts and bases of public international law. The first part of the course explores competing perspectives on international law and politics, namely how the law is made, broken, and upheld. The second part of the course focuses on property rights and economic exchange. This signifies the specific standards and rules that govern international commerce. The third part of the course covers peace, war, and new challenges and developments in international law. Topics in this section of the course include the use of force, human rights, and environmental protection.</p></div>
   </article>
   <h2 class="inst">Emory</h2>
   <article class="paper course">
     <p class="cite"><span class="code">POLS 395</span> <span class="ptitle">American Legal System</span><span class="when">Co-instructor of record, Fall 2019</span></p>
-    <div class="entry-actions"><button type="button" class="entry-btn" data-abs aria-expanded="false" aria-controls="desc-m10">Description</button><a class="entry-btn" href="/s/POLS394.pdf" target="_blank" rel="noopener">Syllabus</a></div>
+    <div class="entry-actions"><button type="button" class="entry-btn" data-abs aria-expanded="false" aria-controls="desc-m10">Description<span class="sr-only"> for American Legal System</span></button><a class="entry-btn" href="/s/POLS394.pdf" target="_blank" rel="noopener">Syllabus<span class="sr-only"> for American Legal System</span><span class="sr-only"> (opens in a new tab)</span></a></div>
     <div class="abstract-body" id="desc-m10" hidden><p>This course is designed to provide students a rigorous introduction to both the legal and social scientific components of judicial decision-making. By the end of this course, students will understand and be able to apply their knowledge of both aspects of judicial decision-making to critically analyze the factors affecting the outcomes of court cases.</p></div>
   </article>
   <article class="paper course">
     <p class="cite"><span class="code">POLS 208</span> <span class="ptitle">Research Design and Methods</span><span class="when">Teaching assistant, Spring 2019</span></p>
-    <div class="entry-actions"><button type="button" class="entry-btn" data-abs aria-expanded="false" aria-controls="desc-m11">Description</button><a class="entry-btn" href="/s/POLS208.pdf" target="_blank" rel="noopener">Syllabus</a></div>
+    <div class="entry-actions"><button type="button" class="entry-btn" data-abs aria-expanded="false" aria-controls="desc-m11">Description<span class="sr-only"> for Research Design and Methods</span></button><a class="entry-btn" href="/s/POLS208.pdf" target="_blank" rel="noopener">Syllabus<span class="sr-only"> for Research Design and Methods</span><span class="sr-only"> (opens in a new tab)</span></a></div>
     <div class="abstract-body" id="desc-m11" hidden><p>This course provides an introduction to the theory and method of contemporary political analysis. It prepares students to read, interpret, critique, design, and conduct original empirical research in political science. Tracing the research process, students will learn how to formulate research questions, theoretical models, and empirical hypotheses; and then how to design a rigorous, detailed plan for collecting or creating data with which to test such hypotheses. The course introduces common research strategies for descriptive and causal inference, which students will use to design an original research project in a group setting. </p></div>
   </article>
 </div>
@@ -134,6 +134,24 @@ document.querySelectorAll("[data-abs]").forEach(function (btn) {
     btn.setAttribute("aria-expanded", String(!open));
     panel.hidden = open;
   });
+});
+var opener = document.getElementById("menu-open"), closer = document.getElementById("menu-close"), panel = document.getElementById("mobile-panel");
+function setMenu(open) {
+  document.body.classList.toggle("menu-open", open);
+  opener.setAttribute("aria-expanded", String(open));
+  if (open) { closer.focus(); } else { opener.focus(); }
+}
+opener.addEventListener("click", function () { setMenu(true); });
+closer.addEventListener("click", function () { setMenu(false); });
+document.addEventListener("keydown", function (e) {
+  if (!document.body.classList.contains("menu-open")) return;
+  if (e.key === "Escape") { setMenu(false); return; }
+  if (e.key === "Tab") {
+    var f = panel.querySelectorAll("a[href],button");
+    var first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  }
 });
 var all = document.getElementById("toggle-all");
 if (all) {
