@@ -4,7 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sivaram Cheruvu — Mockup A</title>
-<meta name="description" content="Typographic mockup of Sivaram Cheruvu&#x27;s academic site.">
+<meta name="description" content="Sivaram Cheruvu, Assistant Professor of Political Science at Michigan State University. Research on courts, compliance, and comparative institutions.">
+<link rel="canonical" href="https://scheruvu1.github.io/mockups/a/">
+<meta property="og:title" content="Sivaram Cheruvu — Mockup A">
+<meta property="og:description" content="Sivaram Cheruvu, Assistant Professor of Political Science at Michigan State University. Research on courts, compliance, and comparative institutions.">
+<meta property="og:url" content="https://scheruvu1.github.io/mockups/a/">
+<meta property="og:image" content="https://scheruvu1.github.io/assets/images/sivaram-cheruvu.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
 <style>
 
 @font-face { font-family: Outfit; src: url("/assets/fonts/outfit-latin.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
@@ -16,7 +23,8 @@
 body { margin:0; background:var(--bg); color:var(--ink); font-family: Inter, "Liberation Sans", sans-serif; font-size: 18px; line-height: 1.65; }
 a { color: var(--accent); }
 .wrap { max-width: 760px; margin: 0 auto; padding: 28px 22px 80px; }
-.top { display:flex; justify-content:space-between; gap:16px; align-items:baseline; margin-bottom: 48px; }
+.top { display:flex; justify-content:space-between; gap:12px 16px; align-items:center; flex-wrap:wrap; margin-bottom: 48px; }
+.top .soc { margin-top: 0; }
 .top nav { display:flex; flex-wrap:wrap; gap: 14px 18px; }
 .top a { color: var(--ink); text-decoration: none; font-size: 14px; letter-spacing: .04em; }
 .top a[aria-current="page"] { border-bottom: 1px solid var(--ink); }
@@ -38,17 +46,25 @@ h2 { font-family: "Liberation Serif", serif; font-weight: 500; font-size: 28px; 
 .abs-panel { color: var(--muted); font-size: 16px; }
 .note { color: var(--accent); font-size: 14px; margin: 6px 0; }
 .contact a { color: var(--ink); }
+.nav-toggle { position: absolute; left: -999px; }
+.nav-btn { display: none; }
+.soc { display:flex; gap:10px; align-items:center; margin-top: 18px; }
+.soc a { width: 36px; height: 36px; display:grid; place-items:center; border: 1px solid #d6d0c6; border-radius: 50%; color: var(--ink); }
+.soc svg { width: 16px; height: 16px; display:block; }
 @media (max-width: 700px) {
   .lead { grid-template-columns: 1fr; }
   .portrait { max-width: 280px; }
-  .top { flex-direction: column; }
+  .top { flex-direction: column; align-items: flex-start; }
+  .top nav { display: none; flex-direction: column; width: 100%; }
+  .nav-btn { display: inline-block; border: 1px solid #d6d0c6; border-radius: 999px; padding: 6px 12px; font-size: 14px; }
+  .nav-toggle:checked ~ .wrap .top nav { display: flex; }
 }
 
 </style>
 </head>
 <body>
-<div class="wrap"><header class="top"><a href="index.html">Sivaram Cheruvu</a>
-<nav aria-label="Primary"><a href="index.html">Home</a><a href="publications.html">Publications</a><a href="/research-1/">Working papers</a><a href="/teaching/">Teaching</a><a href="/s/Cheruvu_CV.pdf">CV</a></nav></header>
+<input class="nav-toggle" id="nav-toggle" type="checkbox">
+<div class="wrap"><header class="top"><a href="/mockups/a/">Sivaram Cheruvu</a><label class="nav-btn" for="nav-toggle">Menu</label><nav aria-label="Primary"><a href="/mockups/a/" aria-current="page">Home</a><a href="/mockups/a/research/">Publications</a><a href="/mockups/a/research-1/">Working papers</a><a href="/mockups/a/teaching/">Teaching</a><a href="/s/Cheruvu_CV.pdf">CV</a></nav><div class="soc" aria-label="Profiles"><a href="mailto:cheruvus@msu.edu" aria-label="Email cheruvus@msu.edu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5h18v12H3z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m3 7 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://scholar.google.com/citations?user=I_IV9HEAAAAJ" aria-label="Google Scholar" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 8 12 13l9.5-5L12 3z" fill="currentColor"/><path d="M6.5 11.2V15c0 1.8 2.4 3.2 5.5 3.2s5.5-1.4 5.5-3.2v-3.8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><a href="https://orcid.org/0000-0002-4747-2537" aria-label="ORCID 0000-0002-4747-2537" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="8.2" cy="10" r="1" fill="currentColor"/><circle cx="12" cy="10" r="1" fill="currentColor"/><circle cx="15.8" cy="10" r="1" fill="currentColor"/><path d="M8.2 12.2v4M12 12.2v4M15.8 12.2v2.2" stroke="currentColor" stroke-width="1.3"/></svg></a><a href="https://twitter.com/SivCheruvu" aria-label="X @SivCheruvu" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19" stroke="currentColor" stroke-width="1.7"/></svg></a></div></header>
 <h1>Sivaram Cheruvu</h1>
 <p class="role">Assistant Professor of Political Science, Michigan State University</p>
 <div class="lead"><div>
@@ -61,7 +77,6 @@ h2 { font-family: "Liberation Serif", serif; font-weight: 500; font-size: 28px; 
 <p>I have received an honorable mention for the 2026 APSA Law and Courts Section Best Journal Article Award, the 2022 Sage Award for best article published in European Union Politics, the 2022 APSA European Politics and Society Section Ernst B. Haas Best Dissertation Award, the 2022 APSA Law and Courts Section Service Award, the 2021 Neal Tate Award, and the 2020 APSA Law and Courts Section Best Graduate Student Paper Award.</p>
 <h2>Community</h2>
 <p>I am the founder and organizer of the Junior Law and Politics Research Community, a forum where junior scholars present work on law and politics. Senior scholars are welcome. <a href="https://sites.google.com/view/jlprc/home">Visit the forum</a> or <a href="https://sites.google.com/view/jlprc/subscribe">subscribe to the listserv</a>.</p>
-<p class="contact">Email cheruvus@msu.edu · <a href="https://twitter.com/SivCheruvu">@SivCheruvu</a> · <a href="https://scholar.google.com/citations?user=I_IV9HEAAAAJ">Google Scholar</a> · <a href="https://orcid.org/0000-0002-4747-2537">ORCID</a></p>
 </div>
 
 <script>
