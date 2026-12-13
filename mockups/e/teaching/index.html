@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teaching — Sivaram Cheruvu</title>
+<meta name="description" content="Courses and syllabi taught by Sivaram Cheruvu.">
+<link rel="canonical" href="https://scheruvu1.github.io/mockups/e/teaching/">
+<meta property="og:title" content="Teaching — Sivaram Cheruvu">
+<meta property="og:description" content="Courses and syllabi taught by Sivaram Cheruvu.">
+<meta property="og:url" content="https://scheruvu1.github.io/mockups/e/teaching/">
+<meta property="og:image" content="https://scheruvu1.github.io/assets/images/sivaram-cheruvu.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<style>
+@font-face { font-family: Outfit; src: url("/assets/fonts/outfit-latin.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Libre Baskerville"; src: url("/assets/fonts/libre-baskerville-italic-latin.woff2") format("woff2"); font-style: italic; font-weight: 400; font-display: swap; }
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid #18453B; outline-offset: 3px; }
+.skip { position: absolute; left: 12px; top: -40px; background: #fff; color: #111; padding: 8px 12px; z-index: 20; }
+.skip:focus { top: 12px; }
+.soc { display: flex; gap: 8px; }
+.soc a { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 999px; }
+.btn { font: inherit; font-size: 14px; font-weight: 650; text-decoration: none; border-radius: 999px; padding: 7px 12px; cursor: pointer; border: 1px solid transparent; display: inline-flex; align-items: center; }
+.btn.ghost { background: transparent; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.abstract { font-size: 16px; line-height: 1.6; }
+.note { font-size: 14px; margin: 8px 0 0; }
+
+:root { color-scheme: light; --green: #18453B; }
+body { background: #fbfaf7; color: #1c1917; font-family: Inter, "Liberation Sans", sans-serif; font-size: 18px; line-height: 1.65; }
+.top { display: flex; align-items: center; gap: 18px; max-width: 1040px; margin: 0 auto; padding: 18px 22px; }
+.brand { font-family: "Liberation Serif", "Nimbus Roman", serif; font-size: 22px; text-decoration: none; color: var(--green); }
+.top nav { display: flex; gap: 16px; margin-left: auto; }
+.top a { text-decoration: none; font-size: 15px; }
+.top nav a[aria-current="page"] { color: var(--green); border-bottom: 2px solid var(--green); }
+.menu { display: none; margin-left: auto; background: #fff; border: 1px solid #d6d3d1; border-radius: 999px; padding: 6px 12px; font: inherit; cursor: pointer; }
+.top .soc a { border: 1px solid #d6d3d1; color: var(--green); }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 10px 22px 72px; }
+h1 { font-family: "Liberation Serif", "Nimbus Roman", serif; font-weight: 500; font-size: clamp(40px, 6vw, 60px); letter-spacing: -0.03em; line-height: 1.05; margin: 0 0 12px; }
+.dek { font-size: 20px; max-width: 42rem; }
+.home-grid { display: grid; grid-template-columns: 1.5fr .7fr; gap: 32px; align-items: start; }
+.home-grid img { width: 100%; max-height: 520px; object-fit: cover; object-position: center 15%; display: block; }
+.featured { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 18px; }
+.card { background: #fff; border: 1px solid #e7e5e4; border-top: 3px solid var(--green); padding: 16px; }
+.card h3, .entry h3 { font-size: 18px; line-height: 1.35; margin: 8px 0; letter-spacing: -0.02em; }
+.card a.title { text-decoration: none; }
+.kicker { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--green); margin: 28px 0 8px; }
+.meta { color: #44403c; font-size: 14px; margin: 0; }
+.entry { padding: 18px 0; border-bottom: 1px solid #e7e5e4; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.tag, .filters button { font: inherit; font-size: 13px; border-radius: 999px; padding: 4px 10px; border: 1px solid #d6d3d1; background: #fff; color: #1c1917; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
+.filters button { cursor: pointer; }
+.filters button[aria-pressed="true"] { background: var(--green); color: #fff; border-color: var(--green); }
+.btn { background: var(--green); color: #fff; }
+.btn.ghost { background: #fff; color: var(--green); border-color: #d6d3d1; }
+.abstract { color: #44403c; }
+.note { color: var(--green); }
+.cta { display: inline-flex; background: var(--green); color: #fff; text-decoration: none; font-weight: 680; border-radius: 999px; padding: 12px 16px; }
+h2.school { font-family: "Liberation Serif", serif; font-weight: 500; font-size: 28px; color: var(--green); margin-bottom: 0; }
+@media (max-width: 800px) {
+  .home-grid, .featured { grid-template-columns: 1fr; }
+  .home-grid img { max-width: 320px; }
+  .menu { display: inline-flex; }
+  .top nav { display: none; position: absolute; top: 64px; left: 0; right: 0; background: #fbfaf7; flex-direction: column; padding: 12px 22px 18px; border-bottom: 1px solid #e7e5e4; }
+  .top nav.open { display: flex; }
+  .top { position: relative; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="top">
+<a class="brand" href="/mockups/e/">Sivaram Cheruvu</a>
+<button class="menu" type="button" data-menu aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav id="site-nav" aria-label="Primary"><a href="/mockups/e/">Home</a><a href="/mockups/e/research/">Publications</a><a href="/mockups/e/research-1/">Working papers</a><a href="/mockups/e/teaching/" aria-current="page">Teaching</a><a href="/s/Cheruvu_CV.pdf">CV</a></nav>
+<div class="soc"><a href="mailto:cheruvus@msu.edu" aria-label="Email cheruvus@msu.edu"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M3 6.5h18v12H3z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m3 7 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://scholar.google.com/citations?user=I_IV9HEAAAAJ" aria-label="Google Scholar" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3 2.5 8 12 13l9.5-5L12 3z" fill="currentColor"/><path d="M6.5 11.2V15c0 1.8 2.4 3.2 5.5 3.2s5.5-1.4 5.5-3.2v-3.8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><a href="https://orcid.org/0000-0002-4747-2537" aria-label="ORCID" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="8.2" cy="10" r="1" fill="currentColor"/><circle cx="12" cy="10" r="1" fill="currentColor"/><circle cx="15.8" cy="10" r="1" fill="currentColor"/></svg></a><a href="https://twitter.com/SivCheruvu" aria-label="X" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19" stroke="currentColor" stroke-width="1.7"/></svg></a></div>
+</header>
+<main id="content" class="wrap">
+<h1>Teaching</h1>
+<p class="dek">Michigan State University, the University of Texas at Dallas, and Emory.</p>
+<h2 class="school">Michigan State University</h2>
+<p class="kicker">Undergraduate</p>
+<article class="entry"><h3>PSCI 3351: COMPARATIVE COURTS AND LAW — (FALL 2025, Fall 2026)</h3>
+<p>This course offers an introduction to the study of judiciaries across the world. It aims to provide a foundation for students to understand the interaction between law, courts, and politics in various contexts. Students will learn about the rule of law, judicial behavior, the role of the judiciary in the separation of powers, among other topics.</p>
+<div class="actions"><a class="btn" href="/s/Comparative_Courts_Syllabus-tthz.pdf" target="_blank" rel="noopener">Syllabus</a></div>
+</article>
+<article class="entry"><h3>PSCI 4363: INTERNATIONAL LAW — (FALL 2025, Fall 2026)</h3>
+<p>This course analyzes the concepts and bases of public international law. The first part of the course explores competing perspectives on international law and politics, namely how the law is made, broken, and upheld. The second part of the course focuses on property rights and economic exchange. This signifies the specific standards and rules that govern international commerce. The third part of the course covers peace, war, and new challenges and developments in international law. Topics in this section of the course include the use of force, human rights, and environmental protection.</p>
+<div class="actions"><a class="btn" href="/s/International_Law_Syllabus_MSU.pdf" target="_blank" rel="noopener">Syllabus</a></div>
+</article>
+<h2 class="school">University of Texas at Dallas</h2>
+<p class="kicker">Graduate</p>
+<article class="entry"><h3>PSCI 6337: COMPARATIVE INSTITUTIONS — (SPRING 2023, SPRING 2025)</h3>
+<p>Political institutions is the study how the contextual features of a collective choice setting affect individual behavior within that setting. Within this course we will study a variety of collective choice settings including elections, legislatures, and judiciaries to examine how rules and procedures affect actors’ behavior and incentives.</p>
+<div class="actions"><a class="btn" href="/s/Comparative_Institutions_Grad_Syllabus.pdf" target="_blank" rel="noopener">Syllabus</a></div>
+</article>
+<article class="entry"><h3>PSCI 6321: PROSEMINAR IN COMPARATIVE POLITICS — (FALL 2022, FALL 2024)</h3>
+<p>This course examines various approaches to the study of comparative politics, including structural, cultural, economic, and institutional theories of government. Students will gain an understanding of major theoretical works in comparative politics as well as empirical applications. Substantive topics include state development, democracy and democratization, party systems, authoritarian governments, economic growth, and civil conflict.</p>
+<div class="actions"><a class="btn" href="/s/Comparative_Politics_Grad_Syllabus.pdf" target="_blank" rel="noopener">Syllabus</a></div>
+</article>
+<article class="entry"><h3>PSCI 6342: COMPARATIVE COURTS AND LAW — (SPRING 2022, SPRING 2024)</h3>
+<p>This course offers a graduate-level introduction to the study of courts and law across countries and international organizations. It aims to provide an overarching survey of the scholarship in courts and law to enable students to complete a research design project in the subject matter.</p>
+<div class="actions"><a class="btn" href="/s/Comparative_Courts_Syllabus.pdf" target="_blank" rel="noopener">Syllabus</a></div>
+</article>
+<p class="kicker">Undergraduate</p>
+<article class="entry"><h3>PSCI 3350: COMPARATIVE POLITICS — (SPRING 2024, SPRING 2025)</h3>
+<p>This course will provide students an introduction to the study of comparative politics. It will start by introducing students to the concepts of regimes and the state. It will then proceed to other topics such as elections, constitutions, revolutions, protests, communication, and gender that inform political life.</p>
+<div class="actions"><a class="btn" href="/s/Comparative_Politics_Syllabus.pdf" target="_blank" rel="noopener">Syllabus</a></div>
+</article>
+<article class="entry"><h3>PSCI 3351: COMPARATIVE COURTS AND LAW — (FALL 2021, FALL 2023)</h3>
+<p>This course offers an introduction to the study of judiciaries across the world. It aims to provide a foundation for students to understand the interaction between law, courts, and politics in various contexts. Students will learn about the rule of law, judicial behavior, the role of the judiciary in the separation of powers, among other topics.</p>
+<div class="actions"><a class="btn" href="/s/Comparartive-Courts-Undergrad.pdf" target="_blank" rel="noopener">Syllabus</a></div>
+</article>
+<article class="entry"><h3>PSCI 4309: POLITICS OF THE EUROPEAN UNION — (FALL 2023)</h3>
+<p>This course will examine the history, institutions, and contemporary politics of the European Union (EU). It will start by providing students the normative and strategic foundations for the creation of the EU’s predecessor organizations. It will then explore the EU’s institutions such as the Commission, Parliament, and Court of Justice and their interactions with one another. Students will also explore the politics of the Euro and the con- sequences of a unified monetary policy. Furthermore, students will learn about the intertwined relationship between national governments and the EU. The course will additionally provide context for emerging euroskepticism and the political dynamics behind Brexit and other anti- EU movements. Lastly, the course will finish by tackling contemporary issues of democratic backsliding in Europe and challenge students to think about whether the EU is a suitable organization to protect liberal democracy.</p>
+<div class="actions"><a class="btn" href="/s/Politics_of_the_European_Union_Syllabus.pdf" target="_blank" rel="noopener">Syllabus</a></div>
+</article>
+<article class="entry"><h3>PSCI 4363: INTERNATIONAL LAW — (FALL 2022, FALL 2024)</h3>
+<p>This course analyzes the concepts and bases of public international law. The first part of the course explores competing perspectives on international law and politics, namely how the law is made, broken, and upheld. The second part of the course focuses on property rights and economic exchange. This signifies the specific standards and rules that govern international commerce. The third part of the course covers peace, war, and new challenges and developments in international law. Topics in this section of the course include the use of force, human rights, and environmental protection.</p>
+<div class="actions"><a class="btn" href="/s/International_Law_Syllabus.pdf" target="_blank" rel="noopener">Syllabus</a></div>
+</article>
+<h2 class="school">Emory</h2>
+<article class="entry"><h3>POLS 395: AMERICAN LEGAL SYSTEM (Co-instructor of record – FALL 2019)</h3>
+<p>This course is designed to provide students a rigorous introduction to both the legal and social scientific components of judicial decision-making. By the end of this course, students will understand and be able to apply their knowledge of both aspects of judicial decision-making to critically analyze the factors affecting the outcomes of court cases.</p>
+<div class="actions"><a class="btn" href="/s/POLS394.pdf" target="_blank" rel="noopener">Syllabus</a></div>
+</article>
+<article class="entry"><h3>POLS 208: RESEARCH DESIGN AND METHODS (Teaching Assistant – SPRING 2019)</h3>
+<p>This course provides an introduction to the theory and method of contemporary political analysis. It prepares students to read, interpret, critique, design, and conduct original empirical research in political science. Tracing the research process, students will learn how to formulate research questions, theoretical models, and empirical hypotheses; and then how to design a rigorous, detailed plan for collecting or creating data with which to test such hypotheses. The course introduces common research strategies for descriptive and causal inference, which students will use to design an original research project in a group setting.</p>
+<div class="actions"><a class="btn" href="/s/POLS208.pdf" target="_blank" rel="noopener">Syllabus</a></div>
+</article>
+</main>
+
+<script>
+document.querySelectorAll("[data-abs]").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    const panel = document.getElementById(btn.getAttribute("aria-controls"));
+    const open = btn.getAttribute("aria-expanded") === "true";
+    btn.setAttribute("aria-expanded", String(!open));
+    panel.hidden = open;
+  });
+});
+document.querySelectorAll("[data-menu]").forEach((btn) => {
+  const nav = document.getElementById(btn.getAttribute("aria-controls"));
+  btn.addEventListener("click", () => {
+    const open = btn.getAttribute("aria-expanded") === "true";
+    btn.setAttribute("aria-expanded", String(!open));
+    nav.classList.toggle("open", !open);
+  });
+  nav.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => {
+    btn.setAttribute("aria-expanded", "false");
+    nav.classList.remove("open");
+  }));
+});
+document.querySelectorAll("[data-filter]").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    const tag = btn.getAttribute("data-filter");
+    document.querySelectorAll("[data-filter]").forEach((b) => {
+      const on = b === btn;
+      b.setAttribute("aria-pressed", String(on));
+    });
+    document.querySelectorAll("[data-tags]").forEach((card) => {
+      const tags = card.getAttribute("data-tags").split(",");
+      card.hidden = tag !== "all" && !tags.includes(tag);
+    });
+  });
+});
+const spyLinks = [...document.querySelectorAll("[data-spy]")];
+if (spyLinks.length && "IntersectionObserver" in window) {
+  const map = new Map(spyLinks.map((a) => [a.getAttribute("href").slice(1), a]));
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      spyLinks.forEach((a) => a.removeAttribute("aria-current"));
+      const link = map.get(entry.target.id);
+      if (link) link.setAttribute("aria-current", "true");
+    });
+  }, { rootMargin: "-20% 0px -70% 0px", threshold: 0 });
+  document.querySelectorAll("main section[id]").forEach((s) => obs.observe(s));
+}
+</script>
+
+</body>
+</html>
