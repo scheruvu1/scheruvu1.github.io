@@ -92,7 +92,7 @@ em{font-style:italic}
 .course .when{display:block;color:var(--muted);font-size:17px}
 
 .site-footer{background:var(--tint);border-top:1px solid var(--line);padding:40px 32px 28px}
-.foot-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px;font-size:18px}
+.foot-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.3fr 1fr;gap:40px;font-size:18px}
 .foot-grid p{margin:0}
 .foot-name{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:17px;margin-bottom:.4em!important}
 .foot-label{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;color:var(--muted);margin-bottom:.4em!important}
