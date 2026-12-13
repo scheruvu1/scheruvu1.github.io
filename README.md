@@ -1,6 +1,8 @@
 # Sivaram Cheruvu
 
-Static copy of the academic site at [sivaramcheruvu.com](https://sivaramcheruvu.com), laid out so GitHub Pages can serve it. The pages are plain HTML. There is no build step.
+Academic site for Sivaram Cheruvu, laid out so GitHub Pages can serve it. The pages are plain HTML. There is no build step.
+
+The earlier root site, with Outfit and Libre Baskerville and plain-text publication links, is the git tag `original-site`.
 
 ## Edit the site
 
@@ -17,9 +19,9 @@ The same navigation is copied at the top of each of those files, and in `404.htm
 
 PDFs, syllabi, and the replication zip live in `s/` and keep the addresses they had on the old site, such as `/s/Cheruvu_CV.pdf`. To replace the CV, upload a new file with the same name. The portrait is `assets/images/sivaram-cheruvu.jpg`.
 
-Publication and working-paper abstracts are `<details>` blocks. The first abstract on each page starts open. Delete the word `open` to leave one collapsed, or add `open` to start it expanded.
+Each publication and working paper has copper buttons, in this order: Abstract (opens the text inline), then one of PDF or Article, then Replication when that archive exists. Each course has Description, then Syllabus, when those exist. A thin line separates the entries. The first publication abstract starts open; the others, and every course description, start collapsed.
 
-Colors, type, and spacing are in `assets/css/style.css`. The live Squarespace site used Adobe fonts (Minerva Modern and Minion Pro Display). This copy uses the free fonts Outfit and Libre Baskerville, which are stored in `assets/fonts/`.
+Colors, type, and spacing are in `assets/css/style.css`. The site uses Crimson Pro, stored in `assets/fonts/`. Semibold is used for the name and headings, regular for body text, and medium for the menu and buttons.
 
 ## Turn on GitHub Pages
 
