@@ -17,7 +17,7 @@ Change the words in the page file, then commit. You do not need to touch the sty
 
 The same navigation is copied at the top of each of those files, and in `404.html`. If you add or rename a page, update that block in every file.
 
-PDFs, syllabi, and the replication zip live in `s/` and keep the addresses they had on the old site, such as `/s/Cheruvu_CV.pdf`. To replace the CV, upload a new file with the same name. The portrait is `assets/images/sivaram-cheruvu.jpg`.
+PDFs, syllabi, and the replication zip live in `s/`. The CV link is `/s/Cheruvu_CV.pdf`. It is rebuilt from `Current_CV.tex` in the private repository `scheruvu1/Academic-CV`: pushing that file from Overleaf compiles it and replaces the PDF. The other `.tex` files in that repository are not published. The portrait is `assets/images/sivaram-cheruvu.jpg`.
 
 Each publication and working paper has copper buttons, in this order: Abstract (opens the text inline), then one of PDF or Article, then Replication when that archive exists. Each course has Description, then Syllabus, when those exist. A thin line separates the entries. The first publication abstract starts open; the others, and every course description, start collapsed.
 
