@@ -6,7 +6,16 @@
   flex-wrap: wrap;
   gap: 8px;
   align-items: center;
-  margin: 0.15em 0 0.9em;
+  margin: 0;
+}
+/* Separator copied from the root site rule `.paper details.abstract`. */
+.paper {
+  margin: 0.15em 0 1.45em;
+  padding-bottom: 0.8em;
+  border-bottom: 1px solid #d5d5d5;
+}
+.paper:has(.abstract-body:not([hidden])) {
+  padding-bottom: 1.05em;
 }
 .entry-btn,
 .paper details.abstract summary.entry-btn {
@@ -30,33 +39,16 @@
 }
 .entry-btn:hover,
 .paper details.abstract summary.entry-btn:hover,
-.paper details.abstract[open] > summary.entry-btn {
+.entry-btn[aria-expanded="true"] {
   background: #ce8464;
   color: #fff;
   text-decoration: none;
 }
-.entry-actions details.abstract {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-  margin: 0;
-  border-bottom: 0;
+.paper .abstract-body {
+  padding: 0.1em 0 0;
 }
-.entry-actions details.abstract[open] {
-  flex-basis: 100%;
-}
-.entry-actions details.abstract summary::before {
-  content: none;
-  margin: 0;
-  width: 0;
-}
-.entry-actions details.abstract summary {
-  padding: 4px 11px;
-}
-.entry-actions details.abstract .abstract-body {
-  flex: 1 0 100%;
-  padding: 0.35em 0 0.15em;
+.paper .abstract-body[hidden] {
+  display: none;
 }
 @media (max-width: 800px) {
   .entry-actions { gap: 6px; }
