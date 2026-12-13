@@ -508,8 +508,18 @@ h6 { font-size: 20px; }
 .mobile-nav a,
 .menu-button {
   font-family: "Crimson Pro", "Liberation Serif", Georgia, serif;
-  font-size: 14px;
   font-weight: 500;
+}
+.desktop-nav,
+.desktop-nav a {
+  font-size: 17px;
+}
+.mobile-nav,
+.mobile-nav a {
+  font-size: 18px;
+}
+.menu-button {
+  font-size: 14px;
 }
 .entry-btn,
 .paper details.abstract summary.entry-btn {
