@@ -86,6 +86,8 @@ em{font-style:italic}
 .abstract-body[hidden]{display:none}.abstract-body p{margin:0}
 .paper:target{background:var(--accent-soft);box-shadow:0 0 0 12px var(--accent-soft);border-radius:2px}
 
+.chapters-section{padding:34px 0 8px;border-top:1px solid var(--line)}
+.chapters-section .inst{margin:0 0 1em}
 .inst{margin-top:1.8em;padding-top:.8em;border-top:1px solid var(--line)}
 .inst:first-of-type{border-top:0}
 .level{color:var(--muted);text-transform:uppercase;letter-spacing:.13em;font-size:15px;margin-top:.2em}
