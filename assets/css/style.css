@@ -73,7 +73,7 @@ em{font-style:italic}
 .jump{font-size:17px;color:var(--muted)}.jump a{display:inline-block;padding:3px 4px;margin-left:8px;text-decoration:none;font-weight:600}.jump a:hover{text-decoration:underline}
 .year-group{display:grid;grid-template-columns:190px minmax(0,1fr);gap:24px;padding:34px 0 8px;border-bottom:1px solid var(--line)}
 .year-group:last-child{border-bottom:0}
-.year{margin:0;font-size:28px;color:var(--accent);position:sticky;top:96px;align-self:start}
+.year{margin:0;font-size:28px;line-height:1.15;color:var(--accent);position:sticky;top:96px;align-self:start}
 .year-items.wide{grid-column:1 / -1}
 .paper{padding:0 0 26px}
 .paper+.paper{padding-top:24px;border-top:1px solid var(--line)}
@@ -86,8 +86,6 @@ em{font-style:italic}
 .abstract-body[hidden]{display:none}.abstract-body p{margin:0}
 .paper:target{background:var(--accent-soft);box-shadow:0 0 0 12px var(--accent-soft);border-radius:2px}
 
-.chapters-section{padding:34px 0 8px;border-top:1px solid var(--line)}
-.chapters-section .inst{margin:0 0 1em}
 .inst{margin-top:1.8em;padding-top:.8em;border-top:1px solid var(--line)}
 .inst:first-of-type{border-top:0}
 .level{color:var(--muted);text-transform:uppercase;letter-spacing:.13em;font-size:15px;margin-top:.2em}
