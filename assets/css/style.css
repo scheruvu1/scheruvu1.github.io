@@ -67,14 +67,14 @@ em{font-style:italic}
 .a-year{font-weight:700;color:var(--accent)}
 .a-text{line-height:1.4}.a-org{display:block;color:var(--muted);font-size:17px}
 
-.pub-section{margin:1.6em 0 .2em;font-size:28px;line-height:1.25;font-weight:650;padding-top:1.1em;border-top:1px solid var(--line)}
+.pub-section{margin:2em 0 .2em;font-size:28px;line-height:1.25;font-weight:650;padding-top:1.4em;border-top:1px solid var(--line)}
 .page-head+.pub-section{margin-top:.6em;padding-top:.4em;border-top:0}
 .page-head{padding-bottom:28px;border-bottom:1px solid var(--line);margin-bottom:8px}
 .lede{color:var(--muted);max-width:42em;font-size:21px}
 .tools{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-top:1.2em}
 .jump{font-size:17px;color:var(--muted)}.jump a{display:inline-block;padding:3px 4px;margin-left:8px;text-decoration:none;font-weight:600}.jump a:hover{text-decoration:underline}
 .year-group{display:grid;grid-template-columns:190px minmax(0,1fr);gap:24px;padding:34px 0 8px;border-bottom:1px solid var(--line)}
-.year-group:last-child{border-bottom:0}
+.year-group:last-child,.year-group:has(+ .pub-section){border-bottom:0}
 .year{margin:0;font-size:28px;line-height:1.15;color:var(--accent);position:sticky;top:96px;align-self:start}
 .year-items.wide{grid-column:1 / -1}
 .paper{padding:0 0 26px}
